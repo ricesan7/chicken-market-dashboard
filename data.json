@@ -2282,6 +2282,20 @@
       "muneHigh": 631.0,
       "muneVolume": 147.0,
       "marketPrice": 220
+    },
+    {
+      "date": "2026/12/08",
+      "dayOfWeek": "Tue",
+      "yearMonth": "2026/12",
+      "momoLow": 806.0,
+      "momoWeighted": 893.0,
+      "momoHigh": 1027.0,
+      "momoVolume": 168.0,
+      "muneLow": 400.0,
+      "muneWeighted": 445.0,
+      "muneHigh": 650.0,
+      "muneVolume": 173.0,
+      "marketPrice": 221
     }
   ],
   "monthly": [
@@ -2472,10 +2486,10 @@
     {
       "yearMonth": "2026/12",
       "quarter": "Q4",
-      "marketPrice": 217.0,
+      "marketPrice": 218,
       "feedPrice": 106308.0,
       "feedChange": null,
-      "usdjpy": 160.74
+      "usdjpy": 160.33
     }
   ],
   "quarterly": [
@@ -2562,11 +2576,11 @@
       "period": "10〜12月期",
       "pricePerTon": 106308.0,
       "changeFromPrev": 3200.0,
-      "usdjpyAvg": 159.37,
-      "usdjpyHigh": 160.74,
+      "usdjpyAvg": 159.23,
+      "usdjpyHigh": 160.33,
       "usdjpyLow": 157.8,
       "notes": "令和8年10〜12月期比+3,200円。値上げ。とうもろこし上昇・大豆粕上昇・海上運賃上昇・円安が要因"
     }
   ],
-  "fetchedAt": "2026/12/09 08:34 JST"
+  "fetchedAt": "2026/12/09 13:02 JST"
 }
