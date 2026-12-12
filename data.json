@@ -2503,7 +2503,7 @@
       "marketPrice": 218.0,
       "feedPrice": 106308.0,
       "feedChange": null,
-      "usdjpy": 161.09
+      "usdjpy": 161.56
     }
   ],
   "quarterly": [
@@ -2590,11 +2590,11 @@
       "period": "10〜12月期",
       "pricePerTon": 106308.0,
       "changeFromPrev": 3200.0,
-      "usdjpyAvg": 159.48,
-      "usdjpyHigh": 161.09,
+      "usdjpyAvg": 159.64,
+      "usdjpyHigh": 161.56,
       "usdjpyLow": 157.8,
       "notes": "令和8年10〜12月期比+3,200円。値上げ。とうもろこし上昇・大豆粕上昇・海上運賃上昇・円安が要因"
     }
   ],
-  "fetchedAt": "2026/12/12 08:33 JST"
+  "fetchedAt": "2026/12/12 13:02 JST"
 }
