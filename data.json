@@ -2678,7 +2678,18 @@
       "usdjpyHigh": 161.5,
       "usdjpyLow": 157.8,
       "notes": "令和8年10〜12月期比+3,200円。値上げ。とうもろこし上昇・大豆粕上昇・海上運賃上昇・円安が要因"
+    },
+    {
+      "year": "2027",
+      "quarter": "Q1",
+      "period": "1〜3月期",
+      "pricePerTon": 107008.0,
+      "changeFromPrev": 700.0,
+      "usdjpyAvg": null,
+      "usdjpyHigh": null,
+      "usdjpyLow": null,
+      "notes": "令和8年10〜12月期比+700円。値上げ。とうもろこし下落・大豆粕値上げ・副原料上昇が要因"
     }
   ],
-  "fetchedAt": "2026/12/20 08:31 JST"
+  "fetchedAt": "2026/12/20 09:10 JST"
 }
