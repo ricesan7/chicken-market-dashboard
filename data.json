@@ -2612,7 +2612,7 @@
     {
       "yearMonth": "2026/12",
       "quarter": "Q4",
-      "marketPrice": 220,
+      "marketPrice": 220.0,
       "feedPrice": 106308.0,
       "feedChange": null,
       "usdjpy": 161.69
@@ -2719,5 +2719,5 @@
       "notes": "令和8年10〜12月期比+700円。値上げ。とうもろこし下落・大豆粕値上げ・副原料上昇が要因"
     }
   ],
-  "fetchedAt": "2026/12/22 13:03 JST"
+  "fetchedAt": "2026/12/23 08:34 JST"
 }
