@@ -2464,6 +2464,20 @@
       "muneHigh": 636.0,
       "muneVolume": 159.0,
       "marketPrice": 225
+    },
+    {
+      "date": "2026/12/26",
+      "dayOfWeek": "Sat",
+      "yearMonth": "2026/12",
+      "momoLow": 820.0,
+      "momoWeighted": 919.0,
+      "momoHigh": 1037.0,
+      "momoVolume": null,
+      "muneLow": 402.0,
+      "muneWeighted": 441.0,
+      "muneHigh": 613.0,
+      "muneVolume": null,
+      "marketPrice": 225
     }
   ],
   "monthly": [
@@ -2654,7 +2668,7 @@
     {
       "yearMonth": "2026/12",
       "quarter": "Q4",
-      "marketPrice": 220.0,
+      "marketPrice": 221,
       "feedPrice": 106308.0,
       "feedChange": null,
       "usdjpy": 161.81
@@ -2761,5 +2775,5 @@
       "notes": "令和8年10〜12月期比+700円。値上げ。とうもろこし下落・大豆粕値上げ・副原料上昇が要因"
     }
   ],
-  "fetchedAt": "2026/12/27 13:01 JST"
+  "fetchedAt": "2026/12/28 08:32 JST"
 }
